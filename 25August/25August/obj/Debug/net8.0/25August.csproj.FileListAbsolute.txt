@@ -1,0 +1,14 @@
+C:\Users\HP\Desktop\25Avqust\25August\25August\bin\Debug\net8.0\25August.exe
+C:\Users\HP\Desktop\25Avqust\25August\25August\bin\Debug\net8.0\25August.deps.json
+C:\Users\HP\Desktop\25Avqust\25August\25August\bin\Debug\net8.0\25August.runtimeconfig.json
+C:\Users\HP\Desktop\25Avqust\25August\25August\bin\Debug\net8.0\25August.dll
+C:\Users\HP\Desktop\25Avqust\25August\25August\bin\Debug\net8.0\25August.pdb
+C:\Users\HP\Desktop\25Avqust\25August\25August\obj\Debug\net8.0\25August.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\25Avqust\25August\25August\obj\Debug\net8.0\25August.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\25Avqust\25August\25August\obj\Debug\net8.0\25August.AssemblyInfo.cs
+C:\Users\HP\Desktop\25Avqust\25August\25August\obj\Debug\net8.0\25August.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\25Avqust\25August\25August\obj\Debug\net8.0\25August.dll
+C:\Users\HP\Desktop\25Avqust\25August\25August\obj\Debug\net8.0\refint\25August.dll
+C:\Users\HP\Desktop\25Avqust\25August\25August\obj\Debug\net8.0\25August.pdb
+C:\Users\HP\Desktop\25Avqust\25August\25August\obj\Debug\net8.0\25August.genruntimeconfig.cache
+C:\Users\HP\Desktop\25Avqust\25August\25August\obj\Debug\net8.0\ref\25August.dll
